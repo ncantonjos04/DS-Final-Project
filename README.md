@@ -1,6 +1,6 @@
 The codebase for this project is contained in this repository: https://githu.com/ncantonjos04/DS-Final-Project 
 
-Please download it as a ZIP file. Submitting the project folder in this Codebench folder was not working since the file size was too large. 
+Please download it as a ZIP file. Then, extract all files in order to open the folder. Submitting the project folder in this Codebench folder was not working since the file size was too large. 
 
 # Project Documentation
 
@@ -10,7 +10,7 @@ Please download it as a ZIP file. Submitting the project folder in this Codebenc
 
 This project uses Python and Jupyter Notebook to construct socioeconomic, food accessibility, and combined datasets, conduct exploratory data analysis, train multiple linear regression models, evaluate PCA, and predict food insecurity in one county. 
 
-EDIT: In order to make the project run from CodeBase for graders, PostgreSQL was removed from the notebook. Intially I had used it but I took it out for this purpose. Data is now processed in memory with pandas and saved as CSV files; PostgreSQL is no longer required. I made this adjustment after the announcement that the project is to be run from CodeBench and also writing the project report, so any mention of PostgreSQL in the report was applicable to my intial run of the notebook on VSCode. On Codebench, PostgreSQL is not used, rather Pandas dataframes are used.
+EDIT: In order to make the project run from CodeBase for graders, PostgreSQL was removed from the notebook. Intially I had used it but I took it out before submission for this purpose. Data is now processed in memory with **pandas** and saved as CSV files; PostgreSQL is no longer required. I made this adjustment after the announcement that the project is to be run from CodeBench and also writing the project report, so any mention of PostgreSQL in the report was applicable to my intial run of the notebook on VSCode. On Codebench, PostgreSQL is not used, rather Pandas dataframes are used.
 
 ## 2. Requirements
 
@@ -42,7 +42,7 @@ DS - Final Project/
 
 ## 4. Setting up Python dependencies
 
-If running NOT on codebench, here are your instructions:
+If running NOT on codebench, here are your instructions on creating a **virtual environment** and **installing required libraries**:
 
 Open the project folder in your notebook environment.
 
@@ -75,7 +75,7 @@ python -m pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupy
 ## 5. Instructions here on running the notebook
 
 1. Open `project.ipynb` in your notebook environment.
-2. Ensure the project root contains the `raw_data/` folder with the files in the structure above.
+2. Ensure the project root contains the `raw_data/` folder with the proper data files.
 3. Install the dependencies in that environment, select its Python kernel if prompted, then restart the kernel and run all cells from top to bottom.
 
-The notebook uses pandas DataFrames for joins and does not request database credentials. It writes the generated socioeconomic, food accessibility, and combined datasets to `processed_data/` as CSV files.
+The notebook uses pandas DataFrames for joins and does not request database credentials. It writes the generated socioeconomic, food accessibility, and combined datasets to `processed_data/` as CSV files and data visualizations to `figures/` as png images.
