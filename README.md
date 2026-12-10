@@ -1,7 +1,10 @@
+The codebase for this project is contained in this repository: https://githu.com/ncantonjos04/DS-Final-Project 
+
+Please download it as a ZIP file. Submitting the project folder in this Codebench folder was not working since the file size was too large. 
+
 # Project Documentation
 
-**CS 439 – Introduction to Data Science | Fall 2026**  
-**Author:** Nadine Angela Cantonjos
+**CS 439 – Introduction to Data Science | Fall 2026 | Nadine Angela Cantonjos**
 
 ## 1. Overview
 
@@ -69,7 +72,7 @@ Install the required packages in your local or CodeBench environment:
 python -m pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter ipykernel
 ```
 
-## 5. Codebench? Instructions here on yunning the notebook
+## 5. Codebench? Instructions here on running the notebook
 
 1. Open `project.ipynb` in your notebook environment.
 2. Ensure the project root contains the `raw_data/` folder with the files in the structure above.
