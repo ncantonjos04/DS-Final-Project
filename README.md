@@ -1,4 +1,4 @@
-The codebase for this project is contained in this repository: https://githu.com/ncantonjos04/DS-Final-Project 
+The codebase for this project is contained in this repository: https://github.com/ncantonjos04/DS-Final-Project 
 
 Please download it as a ZIP file. Then, extract all files in order to open the folder. Submitting the project folder in this Codebench folder was not working since the file size was too large. 
 
