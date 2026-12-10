@@ -72,7 +72,7 @@ Install the required packages in your local or CodeBench environment:
 python -m pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter ipykernel
 ```
 
-## 5. Codebench? Instructions here on running the notebook
+## 5. Instructions here on running the notebook
 
 1. Open `project.ipynb` in your notebook environment.
 2. Ensure the project root contains the `raw_data/` folder with the files in the structure above.
